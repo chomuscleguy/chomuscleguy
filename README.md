@@ -49,20 +49,20 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 <!-- CHALLENGE:START -->
 
-## 💵 ₩100,000 (≈$75) Auto-Trading Challenge
+## 💵 ₩100,000 (≈$76) Auto-Trading Challenge
 
-> Started with **₩100,000** on 2026-11-06 and adding **₩100,000 (≈$75) every month**. A Raspberry Pi bot trades a real Korean brokerage account on its own — every number below is real and updated daily. (USD values are approximate, converted at today's rate.)
+> Started with **₩100,000** on 2026-11-06 and adding **₩100,000 (≈$76) every month**. A Raspberry Pi bot trades a real Korean brokerage account on its own — every number below is real and updated daily. (USD values are approximate, converted at today's rate.)
 
 | | |
 |---|---|
-| 💰 Account value | **₩196,256** (≈$148) |
-| 🏦 Total deposited | ₩199,570 (≈$150) |
-| 📈 Profit / loss | **−₩3,314** (≈$2) (-1.66% of deposits) |
-| ⚙️ Bot strategy return (deposits excluded) | -3.46% |
-| 📊 Just holding the S&P 500 ETF, same period | -1.90% |
-| 🆚 Same deposits, just holding the S&P 500 ETF | ₩198,185 (≈$149) |
+| 💰 Account value | **₩196,071** (≈$148) |
+| 🏦 Total deposited | ₩199,570 (≈$151) |
+| 📈 Profit / loss | **−₩3,499** (≈$3) (-1.75% of deposits) |
+| ⚙️ Bot strategy return (deposits excluded) | -3.52% |
+| 📊 Just holding the S&P 500 ETF, same period | -1.96% |
+| 🆚 Same deposits, just holding the S&P 500 ETF | ₩198,050 (≈$150) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🟢 above its 200-day average |
-| 💱 USD/KRW used above | **1,326.26** (market close 2026-12-02, updated 2026-12-03 07:30 KST) |
+| 💱 USD/KRW used above | **1,322.78** (market close 2026-12-03, updated 2026-12-03 16:00 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -74,15 +74,16 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | ETF | Shares | Price | Value | Weight |
 |---|---|---|---|---|
-| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,990 | ₩87,960 | 44.8% |
-| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩62,700 | ₩62,700 | 31.9% |
-| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 2 | ₩11,455 | ₩22,910 | 11.7% |
-| Cash | | | ₩22,686 | 11.6% |
+| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,975 | ₩87,900 | 44.8% |
+| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩62,690 | ₩62,690 | 32.0% |
+| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,430 | ₩34,290 | 17.5% |
+| Cash | | | ₩11,191 | 5.7% |
 
 ### Recent trades
 
 | Date | Side | ETF | Shares | Price |
 |---|---|---|---|---|
+| 2026-12-03 | BUY | 305080 (US 10-year Treasury futures ETF) | 1 | ₩11,515 |
 | 2026-12-02 | BUY | 114260 (Korea 3-year government bond ETF) | 1 | ₩62,700 |
 | 2026-12-02 | BUY | 305080 (US 10-year Treasury futures ETF) | 1 | ₩11,455 |
 | 2026-12-02 | BUY | 379800 (S&P 500 ETF) | 2 | ₩21,990 |
@@ -106,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-03 07:30 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-03 16:00 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -119,15 +120,15 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 | Strategy | Since | Bot return | Benchmark | vs benchmark | Regime |
 |---|---|---|---|---|---|
 | **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-0.41%** | S&P 500 (SPY) +0.80% | -1.21% | 🟢 BULL |
-| **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+0.89%** | KOSPI 200 (KODEX 200) +6.49% | -5.60% | 🔴 BEAR |
+| **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+1.87%** | KOSPI 200 (KODEX 200) +9.99% | -8.12% | 🔴 BEAR |
 
 ![Paper-trading returns](paper/returns.png)
 
 - 🇺🇸 US stocks top holdings: AMD 10%, AVGO 10%, TSLA 10%, AMZN 10%, META 10%, MSFT 10% · cash 2%
-- 🇰🇷 Korean stocks top holdings: KODEX 단기채권 49%, 신한지주 5%, 하나금융지주 5%, SK스퀘어 5%, 셀트리온 5% · cash 11%
+- 🇰🇷 Korean stocks top holdings: KODEX 단기채권 49%, 하나금융지주 5%, SK스퀘어 5%, 신한지주 5%, 현대모비스 5% · cash 11%
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-03 07:30 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-03 16:00 KST.</sub>
 
 <!-- PAPER:END -->
