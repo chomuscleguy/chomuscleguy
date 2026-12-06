@@ -5,3 +5,4 @@ date,type,amount_krw,note
 2026-12-01,deposit,100000.0,auto-detected
 2026-12-02,other,106.0,dividends / interest / fees / fill diff
 2026-12-03,other,-65.0,dividends / interest / fees / fill diff
+2026-12-04,other,44.0,dividends / interest / fees / fill diff

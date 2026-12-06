@@ -55,14 +55,14 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | | |
 |---|---|
-| 💰 Account value | **₩195,211** (≈$148) |
+| 💰 Account value | **₩195,255** (≈$148) |
 | 🏦 Total deposited | ₩199,570 (≈$152) |
-| 📈 Profit / loss | **−₩4,359** (≈$3) (-2.18% of deposits) |
+| 📈 Profit / loss | **−₩4,315** (≈$3) (-2.16% of deposits) |
 | ⚙️ Bot strategy return (deposits excluded) | -3.95% |
 | 📊 Just holding the S&P 500 ETF, same period | -2.97% |
 | 🆚 Same deposits, just holding the S&P 500 ETF | ₩196,022 (≈$149) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🟢 above its 200-day average |
-| 💱 USD/KRW used above | **1,316.39** (market close 2026-12-04, updated 2026-12-06 16:00 KST) |
+| 💱 USD/KRW used above | **1,316.39** (market close 2026-12-04, updated 2026-12-07 07:30 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -77,7 +77,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 | 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,750 | ₩87,000 | 44.6% |
 | 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩62,700 | ₩62,700 | 32.1% |
 | 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,440 | ₩34,320 | 17.6% |
-| Cash | | | ₩11,191 | 5.7% |
+| Cash | | | ₩11,235 | 5.8% |
 
 ### Recent trades
 
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-06 16:00 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-07 07:30 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -129,6 +129,6 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-06 16:00 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-07 07:30 KST.</sub>
 
 <!-- PAPER:END -->
