@@ -55,14 +55,14 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | | |
 |---|---|
-| 💰 Account value | **₩195,255** (≈$148) |
+| 💰 Account value | **₩194,115** (≈$148) |
 | 🏦 Total deposited | ₩199,570 (≈$152) |
-| 📈 Profit / loss | **−₩4,315** (≈$3) (-2.16% of deposits) |
-| ⚙️ Bot strategy return (deposits excluded) | -3.95% |
-| 📊 Just holding the S&P 500 ETF, same period | -2.97% |
-| 🆚 Same deposits, just holding the S&P 500 ETF | ₩196,022 (≈$149) |
-| 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🟢 above its 200-day average |
-| 💱 USD/KRW used above | **1,316.39** (market close 2026-12-04, updated 2026-12-07 07:30 KST) |
+| 📈 Profit / loss | **−₩5,455** (≈$4) (-2.73% of deposits) |
+| ⚙️ Bot strategy return (deposits excluded) | -4.51% |
+| 📊 Just holding the S&P 500 ETF, same period | -4.15% |
+| 🆚 Same deposits, just holding the S&P 500 ETF | ₩193,634 (≈$147) |
+| 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🔴 below its 200-day average → new deposits go to bonds instead |
+| 💱 USD/KRW used above | **1,313.69** (market close 2026-12-07, updated 2026-12-07 16:00 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -74,9 +74,9 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | ETF | Shares | Price | Value | Weight |
 |---|---|---|---|---|
-| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,750 | ₩87,000 | 44.6% |
-| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩62,700 | ₩62,700 | 32.1% |
-| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,440 | ₩34,320 | 17.6% |
+| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,485 | ₩85,940 | 44.3% |
+| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩62,755 | ₩62,755 | 32.3% |
+| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,395 | ₩34,185 | 17.6% |
 | Cash | | | ₩11,235 | 5.8% |
 
 ### Recent trades
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-07 07:30 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-07 16:00 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -120,7 +120,7 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 | Strategy | Since | Bot return | Benchmark | vs benchmark | Regime |
 |---|---|---|---|---|---|
 | **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-3.80%** | S&P 500 (SPY) -0.67% | -3.13% | 🟢 BULL |
-| **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+0.51%** | KOSPI 200 (KODEX 200) +4.21% | -3.70% | 🔴 BEAR |
+| **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+0.48%** | KOSPI 200 (KODEX 200) +3.49% | -3.01% | 🔴 BEAR |
 
 ![Paper-trading returns](paper/returns.png)
 
@@ -129,6 +129,6 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-07 07:30 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-07 16:00 KST.</sub>
 
 <!-- PAPER:END -->
