@@ -49,20 +49,20 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 <!-- CHALLENGE:START -->
 
-## 💵 ₩100,000 (≈$76) Auto-Trading Challenge
+## 💵 ₩100,000 (≈$75) Auto-Trading Challenge
 
-> Started with **₩100,000** on 2026-11-06 and adding **₩100,000 (≈$76) every month**. A Raspberry Pi bot trades a real Korean brokerage account on its own — every number below is real and updated daily. (USD values are approximate, converted at today's rate.)
+> Started with **₩100,000** on 2026-11-06 and adding **₩100,000 (≈$75) every month**. A Raspberry Pi bot trades a real Korean brokerage account on its own — every number below is real and updated daily. (USD values are approximate, converted at today's rate.)
 
 | | |
 |---|---|
-| 💰 Account value | **₩194,380** (≈$147) |
-| 🏦 Total deposited | ₩199,570 (≈$151) |
+| 💰 Account value | **₩194,380** (≈$146) |
+| 🏦 Total deposited | ₩199,570 (≈$150) |
 | 📈 Profit / loss | **−₩5,190** (≈$4) (-2.60% of deposits) |
 | ⚙️ Bot strategy return (deposits excluded) | -4.38% |
 | 📊 Just holding the S&P 500 ETF, same period | -4.44% |
-| 🆚 Same deposits, just holding the S&P 500 ETF | ₩193,048 (≈$146) |
+| 🆚 Same deposits, just holding the S&P 500 ETF | ₩193,048 (≈$145) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🔴 below its 200-day average → new deposits go to bonds instead |
-| 💱 USD/KRW used above | **1,319.70** (market close 2026-12-10, updated 2026-12-10 16:00 KST) |
+| 💱 USD/KRW used above | **1,330.46** (market close 2026-12-10, updated 2026-12-11 07:30 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-10 16:00 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-11 07:30 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -119,16 +119,16 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 | Strategy | Since | Bot return | Benchmark | vs benchmark | Regime |
 |---|---|---|---|---|---|
-| **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-5.27%** | S&P 500 (SPY) -1.13% | -4.14% | 🔴 BEAR |
+| **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-6.55%** | S&P 500 (SPY) -4.02% | -2.52% | 🔴 BEAR |
 | **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+2.07%** | KOSPI 200 (KODEX 200) +5.94% | -3.87% | 🔴 BEAR |
 
 ![Paper-trading returns](paper/returns.png)
 
-- 🇺🇸 US stocks top holdings: SGOV 49%, AMD 5%, NVDA 5%, AVGO 5%, AMZN 5%, AAPL 5% · cash 1%
+- 🇺🇸 US stocks top holdings: SGOV 50%, AVGO 5%, META 5%, TSLA 5%, NVDA 5%, AMZN 5% · cash 1%
 - 🇰🇷 Korean stocks top holdings: KODEX 단기채권 49%, 현대모비스 5%, 신한지주 5%, 하나금융지주 5%, 삼성물산 5% · cash 11%
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-10 16:00 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-11 07:30 KST.</sub>
 
 <!-- PAPER:END -->
