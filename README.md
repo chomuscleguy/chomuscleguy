@@ -55,14 +55,14 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | | |
 |---|---|
-| 💰 Account value | **₩197,015** (≈$148) |
-| 🏦 Total deposited | ₩199,570 (≈$150) |
-| 📈 Profit / loss | **−₩2,555** (≈$2) (-1.28% of deposits) |
-| ⚙️ Bot strategy return (deposits excluded) | -3.91% |
-| 📊 Just holding the S&P 500 ETF, same period | -2.03% |
-| 🆚 Same deposits, just holding the S&P 500 ETF | ₩197,914 (≈$149) |
+| 💰 Account value | **₩197,745** (≈$147) |
+| 🏦 Total deposited | ₩199,570 (≈$149) |
+| 📈 Profit / loss | **−₩1,825** (≈$1) (-0.91% of deposits) |
+| ⚙️ Bot strategy return (deposits excluded) | -3.56% |
+| 📊 Just holding the S&P 500 ETF, same period | -1.34% |
+| 🆚 Same deposits, just holding the S&P 500 ETF | ₩199,311 (≈$149) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🔴 below its 200-day average → new deposits go to bonds instead |
-| 💱 USD/KRW used above | **1,332.75** (market close 2026-12-21, updated 2026-12-22 07:30 KST) |
+| 💱 USD/KRW used above | **1,341.56** (market close 2026-12-22, updated 2026-12-22 16:00 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -74,10 +74,10 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | ETF | Shares | Price | Value | Weight |
 |---|---|---|---|---|
-| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩21,960 | ₩87,840 | 44.6% |
-| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩61,440 | ₩61,440 | 31.2% |
-| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,610 | ₩34,830 | 17.7% |
-| Cash | | | ₩12,905 | 6.6% |
+| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩22,115 | ₩88,460 | 44.7% |
+| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩61,475 | ₩61,475 | 31.1% |
+| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,635 | ₩34,905 | 17.7% |
+| Cash | | | ₩12,905 | 6.5% |
 
 ### Recent trades
 
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-22 07:30 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-22 16:00 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -129,6 +129,6 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-22 07:30 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-22 16:00 KST.</sub>
 
 <!-- PAPER:END -->
