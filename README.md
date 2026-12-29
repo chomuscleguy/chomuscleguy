@@ -62,7 +62,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 | 📊 Just holding the S&P 500 ETF, same period | -0.85% |
 | 🆚 Same deposits, just holding the S&P 500 ETF | ₩200,303 (≈$150) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🟢 above its 200-day average |
-| 💱 USD/KRW used above | **1,331.48** (market close 2026-12-29, updated 2026-12-29 16:00 KST) |
+| 💱 USD/KRW used above | **1,331.53** (market close 2026-12-29, updated 2026-12-30 07:30 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2026-12-29 16:00 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2026-12-30 07:30 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -119,16 +119,16 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 | Strategy | Since | Bot return | Benchmark | vs benchmark | Regime |
 |---|---|---|---|---|---|
-| **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-2.08%** | S&P 500 (SPY) +0.76% | -2.84% | 🟢 BULL |
+| **🇺🇸 US stocks** — 10 high-conviction stocks from top investors' 13F filings | 2026-11-05 | **-2.78%** | S&P 500 (SPY) +0.45% | -3.23% | 🟢 BULL |
 | **🇰🇷 Korean stocks** — Top 10 holdings of Korea's National Pension Service (5%+ stakes) | 2026-11-06 | **+2.16%** | KOSPI 200 (KODEX 200) +2.67% | -0.51% | 🔴 BEAR |
 
 ![Paper-trading returns](paper/returns.png)
 
-- 🇺🇸 US stocks top holdings: NVDA 10%, LLY 10%, AMZN 10%, AVGO 10%, GOOGL 10%, AAPL 10% · cash 3%
+- 🇺🇸 US stocks top holdings: LLY 10%, NVDA 10%, AMZN 10%, AAPL 10%, MSFT 10%, TSLA 10% · cash 3%
 - 🇰🇷 Korean stocks top holdings: KODEX 단기채권 48%, 현대모비스 6%, 신한지주 5%, 삼성물산 5%, 셀트리온 5% · cash 11%
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-29 16:00 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2026-12-30 07:30 KST.</sub>
 
 <!-- PAPER:END -->
