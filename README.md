@@ -55,14 +55,14 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | | |
 |---|---|
-| 💰 Account value | **₩198,000** (≈$149) |
-| 🏦 Total deposited | ₩199,570 (≈$150) |
-| 📈 Profit / loss | **−₩1,570** (≈$1) (-0.79% of deposits) |
+| 💰 Account value | **₩298,000** (≈$224) |
+| 🏦 Total deposited | ₩299,570 (≈$225) |
+| 📈 Profit / loss | **−₩1,570** (≈$1) (-0.52% of deposits) |
 | ⚙️ Bot strategy return (deposits excluded) | -3.43% |
 | 📊 Just holding the S&P 500 ETF, same period | -0.87% |
-| 🆚 Same deposits, just holding the S&P 500 ETF | ₩200,258 (≈$151) |
+| 🆚 Same deposits, just holding the S&P 500 ETF | ₩300,258 (≈$226) |
 | 🧭 Market regime | KOSPI 200 🔴 below its 200-day average → new deposits go to bonds instead · S&P 500 🟢 above its 200-day average |
-| 💱 USD/KRW used above | **1,330.55** (market close 2026-12-30, updated 2027-01-01 07:30 KST) |
+| 💱 USD/KRW used above | **1,330.55** (market close 2026-12-30, updated 2027-01-01 16:00 KST) |
 
 ![USD/KRW live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopen.er-api.com%2Fv6%2Flatest%2FUSD&query=%24.rates.KRW&label=USD%2FKRW%20now&prefix=%E2%82%A9&color=0a7&cacheSeconds=3600)
 
@@ -74,10 +74,10 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 | ETF | Shares | Price | Value | Weight |
 |---|---|---|---|---|
-| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩22,220 | ₩88,880 | 44.9% |
-| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩61,595 | ₩61,595 | 31.1% |
-| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,540 | ₩34,620 | 17.5% |
-| Cash | | | ₩12,905 | 6.5% |
+| 379800 · KODEX 미국S&P500 (S&P 500 ETF) | 4 | ₩22,220 | ₩88,880 | 29.8% |
+| 114260 · KODEX 국고채3년 (Korea 3-year government bond ETF) | 1 | ₩61,595 | ₩61,595 | 20.7% |
+| 305080 · TIGER 미국채10년선물 (US 10-year Treasury futures ETF) | 3 | ₩11,540 | ₩34,620 | 11.6% |
+| Cash | | | ₩112,905 | 37.9% |
 
 ### Recent trades
 
@@ -107,7 +107,7 @@ Official 2026 Unity Game Jam entry (theme: *Lucky Number*) · solo · Unity 6 ·
 
 If you enjoy following this, you can [sponsor me](https://github.com/sponsors/chomuscleguy). Donations are **support for the project only** — they are not invested in this account and carry no returns, shares or refunds.
 
-<sub>Not investment advice. Personal experiment. Last updated 2027-01-01 07:30 KST.</sub>
+<sub>Not investment advice. Personal experiment. Last updated 2027-01-01 16:00 KST.</sub>
 
 <!-- CHALLENGE:END -->
 
@@ -129,6 +129,6 @@ If you enjoy following this, you can [sponsor me](https://github.com/sponsors/ch
 
 Full dashboard: [portfolio-dashboard](https://github.com/chomuscleguy/portfolio-dashboard)
 
-<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2027-01-01 07:30 KST.</sub>
+<sub>Simulated account, returns only (no amounts). Not investment advice. Updated 2027-01-01 16:00 KST.</sub>
 
 <!-- PAPER:END -->
